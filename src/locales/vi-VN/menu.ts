@@ -3,6 +3,8 @@ export default {
 	'menu.account': 'Tài khoản',
 	'menu.account.center': 'Cá nhân',
 	'menu.Dashboard': 'Trang chủ',
+	'menu.RandomUser': 'Tài khoản ngẫu nhiên',
+	'menu.Quản lý đơn hàng': 'Quản lý đơn hàng',
 	'menu.About': `Giới thiệu ${APP_CONFIG_TIEN_TO_TRUONG.toLowerCase()}`,
 	'menu.News': 'Tin tức',
 
